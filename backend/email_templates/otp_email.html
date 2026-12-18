@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePluse OTP Verification</title>
+</head>
+
+<body style="
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263238;
+">
+    <div style="
+        max-width: 600px;
+        margin: 30px auto;
+        padding: 0 16px;
+    ">
+        <div style="
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #e3eaf2;
+        ">
+
+            <!-- Header -->
+            <div style="
+                background-color: #1769aa;
+                padding: 26px 24px;
+                text-align: center;
+            ">
+                <h1 style="
+                    margin: 0;
+                    color: #ffffff;
+                    font-size: 28px;
+                    letter-spacing: 0.5px;
+                ">
+                    CarePluse
+                </h1>
+
+                <p style="
+                    margin: 8px 0 0;
+                    color: #eaf4ff;
+                    font-size: 14px;
+                ">
+                    Your Healthcare, Connected
+                </p>
+            </div>
+
+            <!-- Email Content -->
+            <div style="padding: 30px 24px;">
+
+                <h2 style="
+                    margin-top: 0;
+                    color: #1769aa;
+                    font-size: 22px;
+                ">
+                    Verify Your Email
+                </h2>
+
+                <p style="font-size: 15px; line-height: 1.7;">
+                    Hello {{name}},
+                </p>
+
+                <p style="font-size: 15px; line-height: 1.7;">
+                    Use the One-Time Password (OTP) below to verify
+                    your identity and continue using CarePluse.
+                </p>
+
+                <!-- OTP Box -->
+                <div style="
+                    margin: 28px 0;
+                    padding: 22px 16px;
+                    background-color: #edf5ff;
+                    border: 1px solid #d5e7fa;
+                    border-radius: 8px;
+                    text-align: center;
+                ">
+                    <p style="
+                        margin: 0 0 12px;
+                        color: #526579;
+                        font-size: 13px;
+                    ">
+                        YOUR VERIFICATION CODE
+                    </p>
+
+                    <div style="
+                        color: #1769aa;
+                        font-size: 32px;
+                        font-weight: bold;
+                        letter-spacing: 8px;
+                    ">
+                        {{otp}}
+                    </div>
+                </div>
+
+                <p style="font-size: 14px; line-height: 1.7;">
+                    For your security, do not share this code with
+                    anyone. If you did not request this verification,
+                    you can safely ignore this email.
+                </p>
+
+                <p style="
+                    margin-top: 28px;
+                    font-size: 15px;
+                    line-height: 1.7;
+                ">
+                    Regards,<br>
+                    <strong>The CarePluse Team</strong>
+                </p>
+            </div>
+
+            <!-- Footer -->
+            <div style="
+                padding: 18px 24px;
+                background-color: #f8fafc;
+                border-top: 1px solid #e8edf3;
+                text-align: center;
+            ">
+                <p style="
+                    margin: 0;
+                    color: #718096;
+                    font-size: 12px;
+                    line-height: 1.6;
+                ">
+                    This is an automated email from CarePluse.
+                    Please do not reply to this message.
+                </p>
+
+                <p style="
+                    margin: 8px 0 0;
+                    color: #94a3b8;
+                    font-size: 11px;
+                ">
+                    &copy; CarePluse. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
